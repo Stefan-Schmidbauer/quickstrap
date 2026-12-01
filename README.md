@@ -599,6 +599,8 @@ Edit `quickstrap/requirements_python.txt` and rebuild:
 
 MIT License - see [LICENSE](quickstrap/LICENSE) file for details.
 
+Private project, not part of any commercial offering; provided free of charge and as is, without warranty or support commitment.
+
 Copyright (c) 2025 Stefan Schmidbauer
 
 ## Contributing
